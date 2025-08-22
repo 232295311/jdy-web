@@ -17,47 +17,112 @@ layout:
     visible: true
 ---
 
-# 简道云-前端代码规范指南
+# 任务转测测试范围文档模板
 
-## 章节内容
+## 概述
 
-{% content-ref url="ming-ming-gui-fan.md" %}
-[ming-ming-gui-fan.md](ming-ming-gui-fan.md)
-{% endcontent-ref %}
+为了解决团队在任务转测时测试范围不明确的问题，我们设计了这套测试范围文档模板。通过标准化的模板，确保测试人员能够全面了解测试范围，避免漏测重要场景。
 
-{% content-ref url="han-shu-gui-fan.md" %}
-[han-shu-gui-fan.md](han-shu-gui-fan.md)
-{% endcontent-ref %}
+## 文件说明
 
-{% content-ref url="react-gui-fan.md" %}
-[react-gui-fan.md](react-gui-fan.md)
-{% endcontent-ref %}
+### 1. 测试范围文档模板.md
+- **用途**: 完整的测试范围文档模板
+- **适用场景**: 复杂任务、重要功能、需要详细测试说明的场景
+- **特点**: 结构完整、内容详细、适合重要任务使用
 
-{% content-ref url="zui-jia-shi-jian.md" %}
-[zui-jia-shi-jian.md](zui-jia-shi-jian.md)
-{% endcontent-ref %}
+### 2. 任务转测模板-简化版.md
+- **用途**: 快速填写的简化模板
+- **适用场景**: 简单任务、快速转测、日常bug修复
+- **特点**: 填写简单、重点突出、适合快速使用
 
-## 名词解释
+### 3. 前端专项检查清单.md
+- **用途**: 前端开发专项检查
+- **适用场景**: 所有前端任务的质量检查
+- **特点**: 专业性强、覆盖全面、适合代码审查
 
-| **术语** | **Emoji** | **解释**          |
-| ------ | --------- | --------------- |
-| 必须     | ✅         | 除非是非常特殊的情况，必须执行 |
-| 禁止️    | ⛔         | 除非是非常特殊的情况，禁止使用 |
-| 建议     | 👍        | 建议这样使用，但没有那么严格  |
-| 不建议    | 🤔        | 不建议这样使用，但没有那么严格 |
-| 可选     | 🔄        | 在你的模块/领域下保持一致即可 |
+## 使用指南
 
-参考：
+### 何时使用完整模板
+- 新功能开发任务
+- 复杂bug修复任务
+- 涉及多个模块的改动
+- 需要详细测试说明的场景
 
-{% embed url="https://datatracker.ietf.org/doc/html/rfc2119" %}
+### 何时使用简化模板
+- 简单bug修复
+- 代码质量改进
+- 快速转测需求
+- 日常维护任务
 
-## 参考文献
+### 何时使用检查清单
+- 所有前端任务
+- 代码提交前检查
+- 功能测试前检查
+- 质量保证检查
 
-* 前端开发白皮书 [https://kms.fineres.com/x/mIBNFg](https://kms.fineres.com/x/mIBNFg)&#x20;
-* 前端组内书写风格讨论 [https://kms.fineres.com/x/bMCeQw](https://kms.fineres.com/x/bMCeQw)
-* 《Clean Code》
+## 最佳实践
 
-## 鸣谢
+### 1. 模板使用原则
+- **完整性**: 确保所有必填项都已填写
+- **准确性**: 描述要具体、准确，避免模糊表述
+- **实用性**: 提供可操作的测试指导
+- **一致性**: 保持团队使用模板的一致性
 
-<div align="left" data-full-width="false"><figure><img src=".gitbook/assets/alisa.png" alt="Alisa.fan" width="64"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/black.png" alt="black.guo" width="64"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/cytus.png" alt="cytus" width="64"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/downy.png" alt="" width="64"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/ekko.png" alt="ekko"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/eric.png" alt="eric.wang"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/fan.png" alt="fan.robin"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/kevin.png" alt="kevin.shi"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/lei.png" alt="lei.wang" width="64"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/liaw.png" alt="liaw"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/random.png" alt="random" width="64"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/sean.png" alt="sean.yang"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/skye.png" alt="skye"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/stan.png" alt="stan.yang"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/wilson.png" alt="wilson.yang"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/windy.png" alt="windy"><figcaption></figcaption></figure></div>
+### 2. 填写建议
+- **问题描述**: 用简洁的语言描述问题现象
+- **解决方案**: 说明修改思路和具体实现
+- **测试重点**: 列出3-5个关键测试点
+- **兼容性要求**: 根据实际情况勾选
+
+### 3. 团队协作
+- **统一标准**: 团队统一使用模板格式
+- **及时更新**: 根据使用反馈持续优化模板
+- **知识共享**: 分享优秀的测试范围文档案例
+- **培训指导**: 新同事入职时进行模板使用培训
+
+## 模板优化建议
+
+### 1. 持续改进
+- 收集团队使用反馈
+- 分析常见问题和遗漏点
+- 定期更新模板内容
+- 优化填写流程
+
+### 2. 自动化支持
+- 考虑集成到项目管理工具
+- 开发模板填写助手
+- 自动化检查必填项
+- 智能推荐测试要点
+
+### 3. 质量提升
+- 建立模板使用效果评估
+- 收集测试人员反馈
+- 优化模板结构和内容
+- 提升模板的实用性
+
+## 常见问题
+
+### Q: 模板太复杂，填写耗时？
+A: 可以选择简化版模板，或者根据任务复杂度选择性地填写相关部分。
+
+### Q: 如何确保模板被正确使用？
+A: 建立代码审查机制，将测试范围文档作为转测的必要条件。
+
+### Q: 模板是否需要根据项目特点调整？
+A: 是的，建议根据具体项目特点和技术栈对模板进行适当调整。
+
+### Q: 如何提高模板的复用性？
+A: 可以通过项目管理工具集成、建立模板库、提供快速复制功能等方式提高复用性。
+
+## 联系方式
+
+如有模板使用问题或改进建议，请联系：
+- 团队负责人：[姓名]
+- 技术负责人：[姓名]
+- 测试负责人：[姓名]
+
+---
+
+*最后更新时间: 2024年*
+*版本: v1.0*
 
